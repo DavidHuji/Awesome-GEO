@@ -42,5 +42,6 @@ This is a niche area, which is increasingly receiving attention from the communi
 
 ## Open-Source Resources
 
+- CanBotRead AI Crawler Benchmark — MIT-licensed 25-domain SaaS empirical dataset and deterministic web checker testing 12 AI crawlers, edge WAF HTTP 403 blocks, no-JS CSR blank pages, and /llms.txt compliance. [[GitHub]](https://github.com/Cleoooyan/ai-crawler-benchmark) [[Live Tool]](https://canbotread.com/)
 - Elmo — Open-source Profound alternative that tracks how ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention and cite a brand, available self-hosted or as a managed cloud service. [[GitHub]](https://github.com/elmohq/elmo)
 - NotFair GEO Optimizer — Open-source (MIT) agent skill for Claude Code, Codex, and other compatible coding agents that audits, rewrites, or plans content for citation in ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews. Scores evidence density, structure and position, authority signals, and AI crawlability, builds on the methods from the GEO paper (arXiv:2311.09735), and requires real, cited sources instead of fabricated statistics or quotes. [[Source]](https://github.com/nowork-studio/notfair-plugin/tree/main/seo/geo-optimizer) — Built by [NotFair](https://notfair.co).
