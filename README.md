@@ -16,6 +16,7 @@ This is a niche area, which is increasingly receiving attention from the communi
 - Multimodal Generative Engine Optimization: Rank Manipulation for Vision–Language Model Rankers [[Paper]](https://arxiv.org/abs/2601.12263)
 - Navigating the Shift: A Comparative Analysis of Web Search and Generative AI Response Generation [[Paper]](https://arxiv.org/abs/2601.16858)
 - One Polluted Page Is Enough: Evaluating Web Content Pollution in LLM Recommenders, EMNLP 2026 Findings, [[Paper]](https://arxiv.org/abs/2606.13610) [[Code]](https://github.com/leoluolol/forge-benchmark) [[Dataset]](https://huggingface.co/datasets/leoluo25933/forge-benchmark)
+- From SEO to GEO: a context-based, evidence-graded framework for being understood by generative AI assistants, technical report (not peer reviewed) [[Paper]](https://doi.org/10.5281/zenodo.25428439) [[Dataset]](https://huggingface.co/datasets/secular-labs/geo-checks-evidence-grades)
 
 ## 2025
 
