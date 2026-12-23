@@ -16,6 +16,7 @@ This is a niche area, which is increasingly receiving attention from the communi
 - Multimodal Generative Engine Optimization: Rank Manipulation for Vision–Language Model Rankers [[Paper]](https://arxiv.org/abs/2601.12263)
 - Navigating the Shift: A Comparative Analysis of Web Search and Generative AI Response Generation [[Paper]](https://arxiv.org/abs/2601.16858)
 - One Polluted Page Is Enough: Evaluating Web Content Pollution in LLM Recommenders, EMNLP 2026 Findings, [[Paper]](https://arxiv.org/abs/2606.13610) [[Code]](https://github.com/leoluolol/forge-benchmark) [[Dataset]](https://huggingface.co/datasets/leoluo25933/forge-benchmark)
+- The 2026 State of Generative Engine Optimization: four AI search products on the same 280 buyer questions, compared with each engine's own run-to-run noise on 25 of them [[Paper and Dataset]](https://doi.org/10.5281/zenodo.25546513)
 
 ## 2025
 
