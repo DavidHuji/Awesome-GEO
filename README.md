@@ -12,6 +12,8 @@ This is a niche area, which is increasingly receiving attention from the communi
 
 ## 2026
 
+- Tokino ChatGPT Local Business Counts (2026): aggregate CSV datasets for 2,373 sampled Google Maps home-service listings across 10 US cities on November 29, 2026 and 2,335 storefront listings across the same cities on December 14, 2026, with ChatGPT naming counts, exact questions and methods, CC BY 4.0. [[Home services]](https://tokino.ai/study) [[Storefronts]](https://tokino.ai/study/storefront)
+
 - IF-GEO: Conflict-Aware Instruction Fusion for Multi-Query Generative Engine Optimization [[Paper]](https://arxiv.org/abs/2601.13938)
 - Multimodal Generative Engine Optimization: Rank Manipulation for Vision–Language Model Rankers [[Paper]](https://arxiv.org/abs/2601.12263)
 - Navigating the Shift: A Comparative Analysis of Web Search and Generative AI Response Generation [[Paper]](https://arxiv.org/abs/2601.16858)
